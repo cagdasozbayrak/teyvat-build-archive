@@ -44,6 +44,8 @@ export const ARTIFACT_SETS = [
   "Disenchantment in Deep Shadow",
   "Echoes of an Offering",
   "Emblem of Severed Fate",
+  "Empyrean Sojourn",
+  "Epochal Advent",
   "Finale of the Deep Galleries",
   "Flower of Paradise Lost",
   "Fragment of Harmonic Whimsy",
